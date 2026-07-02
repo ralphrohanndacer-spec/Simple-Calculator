@@ -3,6 +3,7 @@ import sys
 
 from PySide6.QtWidgets import QMainWindow, QApplication, QWidget, QVBoxLayout, QHBoxLayout, QPushButton, QLineEdit
 from PySide6.QtCore import Qt
+from PySide6.QtGui import QIcon
 
 
 class Calculator(QMainWindow):
@@ -84,6 +85,7 @@ class Calculator(QMainWindow):
 
     def set_up_styles(self):
         self.setWindowTitle("Calculator")
+        self.setWindowIcon(QIcon("icon.png"))
 
         self.display_input.setPlaceholderText("0")
         self.display_input.setAlignment(Qt.AlignmentFlag.AlignRight)
